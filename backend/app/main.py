@@ -1,3 +1,4 @@
+from app.routers import inventory
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, Depends
@@ -81,3 +82,5 @@ def health_check(db: Session = Depends(get_db)):
         "mode": "simulation"
     }
 app.include_router(routing.router)
+
+app.include_router(inventory.router)
