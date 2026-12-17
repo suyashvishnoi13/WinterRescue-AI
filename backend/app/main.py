@@ -84,3 +84,6 @@ def health_check(db: Session = Depends(get_db)):
 app.include_router(routing.router)
 
 app.include_router(inventory.router)
+
+from app.routers import agent
+app.include_router(agent.router)
