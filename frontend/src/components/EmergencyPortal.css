@@ -1,0 +1,234 @@
+.citizen-page {
+  min-height: 100vh;
+  background: #f0f5fa;
+  color: #172b4d;
+  font-family: Arial, sans-serif;
+  color-scheme: light;
+}
+
+.citizen-page * {
+  box-sizing: border-box;
+}
+
+.citizen-header {
+  background: linear-gradient(135deg, #082f49, #0369a1);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.citizen-header svg {
+  margin: auto;
+  color: #a5f3fc;
+}
+
+.citizen-header h1 {
+  font-size: 32px;
+  font-weight: 800;
+  margin: 12px 0;
+  color: white;
+}
+
+.citizen-header h2 {
+  font-size: 21px;
+  color: #e0f2fe;
+}
+
+.citizen-header p {
+  color: #bae6fd;
+  margin-top: 10px;
+}
+
+.citizen-container {
+  max-width: 650px;
+  margin: auto;
+  padding: 20px 15px;
+}
+
+.citizen-card {
+  background: white;
+  padding: 24px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 5px 20px #00000008;
+}
+
+.citizen-card h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #172b4d;
+}
+
+.citizen-card h3 {
+  font-weight: 700;
+  margin: 20px 0 12px;
+}
+
+.citizen-resources,
+.citizen-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.citizen-page .resource-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 22px 10px;
+  background: #f8fafc;
+  border: 2px solid #e2e8f0;
+  border-radius: 14px;
+  color: #0369a1;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.citizen-page .resource-option.selected {
+  border-color: #0284c7;
+  background: #e0f2fe;
+}
+
+.citizen-page label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 16px 0 7px;
+  color: #334155;
+}
+
+.citizen-page input,
+.citizen-page select {
+  width: 100%;
+  padding: 13px;
+  background: white;
+  color: #172b4d;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  font-size: 15px;
+}
+
+.citizen-page input:focus,
+.citizen-page select:focus {
+  outline: 2px solid #38bdf8;
+}
+
+.citizen-page .location-button,
+.citizen-page .track-button,
+.citizen-page .emergency-submit {
+  width: 100%;
+  padding: 15px;
+  margin-top: 18px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.citizen-page .location-button {
+  background: #e0f2fe;
+  color: #0369a1;
+  border: 1px solid #bae6fd;
+}
+
+.location-status {
+  color: #64748b;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.citizen-page .citizen-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.citizen-page .citizen-checkbox input {
+  width: 18px;
+  height: 18px;
+  accent-color: #0284c7;
+}
+
+.citizen-page .emergency-submit {
+  background: #dc2626;
+  color: white;
+  border: none;
+  font-size: 17px;
+}
+
+.citizen-page .emergency-submit:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.citizen-page .track-button {
+  background: #0369a1;
+  color: white;
+  border: none;
+}
+
+.citizen-success,
+.tracking-result {
+  background: #ecfdf5;
+  border: 1px solid #86efac;
+  color: #166534;
+  border-radius: 12px;
+  padding: 18px;
+  margin-top: 18px;
+}
+
+.citizen-success {
+  text-align: center;
+}
+
+.citizen-success svg {
+  margin: auto;
+}
+
+.citizen-success button {
+  margin-top: 12px;
+  background: #166534;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+}
+
+.citizen-demo {
+  padding: 12px;
+  background: #fef3c7;
+  color: #92400e;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  font-size: 13px;
+}
+
+.citizen-error {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.citizen-footer {
+  text-align: center;
+  color: #64748b;
+  padding: 24px;
+  font-size: 13px;
+}
+
+@media (max-width: 480px) {
+  .citizen-card {
+    padding: 18px;
+  }
+
+  .citizen-header h1 {
+    font-size: 27px;
+  }
+}

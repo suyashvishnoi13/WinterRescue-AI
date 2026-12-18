@@ -93,3 +93,6 @@ app.include_router(dashboard.router)
 
 from app.routers import benchmark
 app.include_router(benchmark.router)
+
+from app.routers import admin
+app.include_router(admin.router)

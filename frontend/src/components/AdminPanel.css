@@ -1,0 +1,101 @@
+.admin-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.admin-banner {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.admin-banner > div {
+  flex: 1;
+}
+
+.admin-banner small {
+  color: #22d3ee;
+}
+
+.admin-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.admin-tabs button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+  align-items: end;
+}
+
+.admin-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.admin-field input,
+.admin-field select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background: #0f172a;
+  color: #f8fafc;
+  outline: none;
+}
+
+.admin-field input:focus,
+.admin-field select:focus {
+  border-color: #22d3ee;
+}
+
+.admin-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #cbd5e1;
+}
+
+.admin-check input {
+  accent-color: #22d3ee;
+  width: 18px;
+  height: 18px;
+}
+
+.admin-form button {
+  min-height: 44px;
+}
+
+.admin-tracking {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  border-radius: 10px;
+  line-height: 2;
+}
+
+.admin-tracking strong {
+  color: #4ade80;
+  text-transform: capitalize;
+}
+
+@media (max-width: 700px) {
+  .admin-form {
+    grid-template-columns: 1fr;
+  }
+}
