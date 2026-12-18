@@ -1,0 +1,79 @@
+[
+  {
+    "endpoint": "/api/health",
+    "total_requests": 20,
+    "successful_requests": 20,
+    "failed_requests": 0,
+    "average_ms": 18.81,
+    "median_ms": 5.87,
+    "p95_ms": 7.67,
+    "max_ms": 264.6,
+    "success_rate_percentage": 100.0
+  },
+  {
+    "endpoint": "/api/dashboard/overview",
+    "total_requests": 20,
+    "successful_requests": 20,
+    "failed_requests": 0,
+    "average_ms": 78.56,
+    "median_ms": 59.55,
+    "p95_ms": 130.55,
+    "max_ms": 242.02,
+    "success_rate_percentage": 100.0
+  },
+  {
+    "endpoint": "/api/inventory/summary",
+    "total_requests": 20,
+    "successful_requests": 20,
+    "failed_requests": 0,
+    "average_ms": 13.87,
+    "median_ms": 11.69,
+    "p95_ms": 17.28,
+    "max_ms": 55.12,
+    "success_rate_percentage": 100.0
+  },
+  {
+    "endpoint": "/api/priority/queue",
+    "total_requests": 20,
+    "successful_requests": 20,
+    "failed_requests": 0,
+    "average_ms": 26.72,
+    "median_ms": 20.01,
+    "p95_ms": 40.01,
+    "max_ms": 112.85,
+    "success_rate_percentage": 100.0
+  },
+  {
+    "endpoint": "/api/priority/compare",
+    "total_requests": 20,
+    "successful_requests": 20,
+    "failed_requests": 0,
+    "average_ms": 19.09,
+    "median_ms": 14.74,
+    "p95_ms": 20.77,
+    "max_ms": 104.18,
+    "success_rate_percentage": 100.0
+  },
+  {
+    "endpoint": "/api/simulation/stats",
+    "total_requests": 20,
+    "successful_requests": 20,
+    "failed_requests": 0,
+    "average_ms": 24.36,
+    "median_ms": 22.38,
+    "p95_ms": 26.62,
+    "max_ms": 73.3,
+    "success_rate_percentage": 100.0
+  },
+  {
+    "endpoint": "/api/agent/health",
+    "total_requests": 20,
+    "successful_requests": 20,
+    "failed_requests": 0,
+    "average_ms": 75.87,
+    "median_ms": 63.57,
+    "p95_ms": 93.02,
+    "max_ms": 290.22,
+    "success_rate_percentage": 100.0
+  }
+]

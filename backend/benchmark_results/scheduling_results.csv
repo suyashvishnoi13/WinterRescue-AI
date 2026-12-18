@@ -1,0 +1,5 @@
+requests,selection_limit,fcfs_time_ms,priority_time_ms,fcfs_average_priority,heap_average_priority,priority_improvement_percentage,fcfs_critical_requests,heap_critical_requests,fcfs_medical_emergencies,heap_medical_emergencies
+500,100,0.0031,0.251,82.05,141.57,72.54,31,87,8,36
+1000,200,0.0022,0.8113,85.69,136.59,59.4,73,160,18,68
+5000,1000,0.0104,5.2578,84.86,136.72,61.11,383,805,94,354
+10000,2000,0.0199,10.0474,84.9,137.29,61.71,786,1666,187,688

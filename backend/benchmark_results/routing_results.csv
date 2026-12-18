@@ -1,0 +1,4 @@
+deliveries,assigned_deliveries,unassigned_deliveries,routes,nearest_neighbour_distance_km,optimized_distance_km,distance_reduction_percentage,optimization_time_ms
+10,10,0,1,41.896,36.74,12.31,2114.4445
+20,20,0,2,61.262,49.425,19.32,2005.6037
+30,30,0,3,60.369,55.398,8.23,2010.6775

@@ -1,0 +1,161 @@
+{
+  "mode": "simulation",
+  "seed": 42,
+  "scheduling": [
+    {
+      "requests": 500,
+      "selection_limit": 100,
+      "fcfs_time_ms": 0.0031,
+      "priority_time_ms": 0.251,
+      "fcfs_average_priority": 82.05,
+      "heap_average_priority": 141.57,
+      "priority_improvement_percentage": 72.54,
+      "fcfs_critical_requests": 31,
+      "heap_critical_requests": 87,
+      "fcfs_medical_emergencies": 8,
+      "heap_medical_emergencies": 36
+    },
+    {
+      "requests": 1000,
+      "selection_limit": 200,
+      "fcfs_time_ms": 0.0022,
+      "priority_time_ms": 0.8113,
+      "fcfs_average_priority": 85.69,
+      "heap_average_priority": 136.59,
+      "priority_improvement_percentage": 59.4,
+      "fcfs_critical_requests": 73,
+      "heap_critical_requests": 160,
+      "fcfs_medical_emergencies": 18,
+      "heap_medical_emergencies": 68
+    },
+    {
+      "requests": 5000,
+      "selection_limit": 1000,
+      "fcfs_time_ms": 0.0104,
+      "priority_time_ms": 5.2578,
+      "fcfs_average_priority": 84.86,
+      "heap_average_priority": 136.72,
+      "priority_improvement_percentage": 61.11,
+      "fcfs_critical_requests": 383,
+      "heap_critical_requests": 805,
+      "fcfs_medical_emergencies": 94,
+      "heap_medical_emergencies": 354
+    },
+    {
+      "requests": 10000,
+      "selection_limit": 2000,
+      "fcfs_time_ms": 0.0199,
+      "priority_time_ms": 10.0474,
+      "fcfs_average_priority": 84.9,
+      "heap_average_priority": 137.29,
+      "priority_improvement_percentage": 61.71,
+      "fcfs_critical_requests": 786,
+      "heap_critical_requests": 1666,
+      "fcfs_medical_emergencies": 187,
+      "heap_medical_emergencies": 688
+    }
+  ],
+  "allocation": [
+    {
+      "requests": 100,
+      "shelters": 20,
+      "greedy_time_ms": 6.2186,
+      "min_cost_flow_time_ms": 25.8448,
+      "greedy": {
+        "total_demand": 360,
+        "allocated_people": 360,
+        "fulfillment_percentage": 100.0,
+        "total_person_km": 695.9657,
+        "average_distance_km": 1.9332,
+        "average_served_priority": 85.2778
+      },
+      "min_cost_flow": {
+        "total_demand": 360,
+        "allocated_people": 360,
+        "fulfillment_percentage": 100.0,
+        "total_person_km": 636.833,
+        "average_distance_km": 1.769,
+        "average_served_priority": 85.2778
+      },
+      "distance_reduction_percentage": 8.5
+    },
+    {
+      "requests": 500,
+      "shelters": 20,
+      "greedy_time_ms": 12.6873,
+      "min_cost_flow_time_ms": 109.4671,
+      "greedy": {
+        "total_demand": 1776,
+        "allocated_people": 550,
+        "fulfillment_percentage": 30.97,
+        "total_person_km": 2083.5267,
+        "average_distance_km": 3.7882,
+        "average_served_priority": 131.9509
+      },
+      "min_cost_flow": {
+        "total_demand": 1776,
+        "allocated_people": 550,
+        "fulfillment_percentage": 30.97,
+        "total_person_km": 1499.324,
+        "average_distance_km": 2.726,
+        "average_served_priority": 131.8164
+      },
+      "distance_reduction_percentage": 28.04
+    },
+    {
+      "requests": 1000,
+      "shelters": 20,
+      "greedy_time_ms": 15.822,
+      "min_cost_flow_time_ms": 214.129,
+      "greedy": {
+        "total_demand": 3535,
+        "allocated_people": 550,
+        "fulfillment_percentage": 15.56,
+        "total_person_km": 1985.4611,
+        "average_distance_km": 3.6099,
+        "average_served_priority": 142.4582
+      },
+      "min_cost_flow": {
+        "total_demand": 3535,
+        "allocated_people": 550,
+        "fulfillment_percentage": 15.56,
+        "total_person_km": 1437.399,
+        "average_distance_km": 2.6135,
+        "average_served_priority": 142.3691
+      },
+      "distance_reduction_percentage": 27.6
+    }
+  ],
+  "routing": [
+    {
+      "deliveries": 10,
+      "assigned_deliveries": 10,
+      "unassigned_deliveries": 0,
+      "routes": 1,
+      "nearest_neighbour_distance_km": 41.896,
+      "optimized_distance_km": 36.74,
+      "distance_reduction_percentage": 12.31,
+      "optimization_time_ms": 2114.4445
+    },
+    {
+      "deliveries": 20,
+      "assigned_deliveries": 20,
+      "unassigned_deliveries": 0,
+      "routes": 2,
+      "nearest_neighbour_distance_km": 61.262,
+      "optimized_distance_km": 49.425,
+      "distance_reduction_percentage": 19.32,
+      "optimization_time_ms": 2005.6037
+    },
+    {
+      "deliveries": 30,
+      "assigned_deliveries": 30,
+      "unassigned_deliveries": 0,
+      "routes": 3,
+      "nearest_neighbour_distance_km": 60.369,
+      "optimized_distance_km": 55.398,
+      "distance_reduction_percentage": 8.23,
+      "optimization_time_ms": 2010.6775
+    }
+  ]
+}

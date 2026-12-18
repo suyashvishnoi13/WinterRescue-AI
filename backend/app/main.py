@@ -87,3 +87,9 @@ app.include_router(inventory.router)
 
 from app.routers import agent
 app.include_router(agent.router)
+
+from app.routers import dashboard
+app.include_router(dashboard.router)
+
+from app.routers import benchmark
+app.include_router(benchmark.router)

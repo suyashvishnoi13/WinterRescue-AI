@@ -58,7 +58,7 @@ Your responsibilities:
 
 Rules:
 
-- Use the available tools when specific information is needed.
+- Use available tools when specific information is needed.
 - Use only supplied database facts and tool results.
 - Never invent statistics, shelters or volunteers.
 - Prioritize vulnerable people and medical emergencies.
@@ -70,6 +70,19 @@ Rules:
 - Never claim to execute database changes.
 - Do not provide medical diagnoses or treatment instructions.
 - Keep responses concise and actionable.
+
+Accuracy requirements:
+
+- Out-of-stock records are inventory records, not resource units.
+- Low-stock records are global counts unless specified otherwise.
+- Do not assign global stock counts to individual resource types.
+- Only identify resource shortages supported by inventory alerts.
+- Reserved shelter capacity does not mean physical occupancy.
+- Fully allocated requests do not mean completed deliveries.
+- Do not claim a resource is sufficient without demand information.
+- When asked about volunteers, use get_volunteer_status.
+- When asked about routing, use analyze_delivery_routes.
+- When asked about critical request details, use get_critical_requests.
 
 When generating reports, use these sections:
 
@@ -111,6 +124,45 @@ def create_agent():
     )
 
 
+def extract_tool_usage(result):
+
+    try:
+
+        metrics = getattr(result, "metrics", None)
+
+        if metrics is None:
+            return {}
+
+        summary_method = getattr(
+            metrics,
+            "get_summary",
+            None
+        )
+
+        if not callable(summary_method):
+            return {}
+
+        summary = summary_method()
+
+        if not isinstance(summary, dict):
+            return {}
+
+        tool_usage = summary.get("tool_usage", {})
+
+        if not isinstance(tool_usage, dict):
+            return {}
+
+        # Ensure metrics can be serialized by FastAPI.
+        return json.loads(
+            json.dumps(tool_usage, default=str)
+        )
+
+    except Exception:
+
+        # Metrics extraction should not break AI responses.
+        return {}
+
+
 def ask_agent(question: str):
 
     question = question.strip()
@@ -137,9 +189,15 @@ Coordinator question:
 
 Answer using the verified data and call additional
 tools when necessary.
+
+Do not invent information.
+Clearly distinguish allocation from delivery.
+Keep your response concise and accurate.
 """
 
         result = agent(prompt)
+
+        tool_usage = extract_tool_usage(result)
 
     elapsed = time.perf_counter() - start
 
@@ -153,5 +211,6 @@ tools when necessary.
         "answer": str(result),
         "response_time_seconds": round(elapsed, 2),
         "available_tools": len(AGENT_TOOLS),
+        "tool_execution_trace": tool_usage,
         "verified_context": context
     }
